@@ -1,0 +1,12 @@
+============================= test session starts =============================
+collecting ... collected 7 items
+
+tests/test_acceptance.py::test_at01_rolling_windows_restart_at_maintenance PASSED [ 14%]
+tests/test_acceptance.py::test_at01_pre_reset_spike_does_not_leak_after_reset PASSED [ 28%]
+tests/test_acceptance.py::test_no_post_fault_information_in_features PASSED [ 42%]
+tests/test_acceptance.py::test_labels_horizon_and_censoring PASSED       [ 57%]
+tests/test_acceptance.py::test_at02_new_machine_without_history_reports_limits PASSED [ 71%]
+tests/test_acceptance.py::test_at03_reduced_technician_capacity_recalculates_policy PASSED [ 85%]
+tests/test_acceptance.py::test_model_beats_usage_age_baseline_and_is_versioned PASSED [100%]
+
+============================== 7 passed in 3.90s ==============================

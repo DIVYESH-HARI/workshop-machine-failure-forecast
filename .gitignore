@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local tool / editor settings
+.claude/
+.vscode/
+.idea/
+/launch.json
+
+# Secrets (none are used, but never commit these)
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# models/ and data/processed/ ARE committed: the Render free plan serves them without retraining.
+
+# Runtime audit log written by the dashboard
+data/audit_log.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

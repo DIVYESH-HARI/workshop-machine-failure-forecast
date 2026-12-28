@@ -1,0 +1,7 @@
+error_type,machineID,timestamp,prob,fault_date,failed_components,top_factors
+false alarm,35,2015-11-15 06:00:00,0.9558824,,,"Hours since any maintenance = 312.0 (raises risk) | Voltage, 24h mean = 190.1 (raises risk) | Rotation (load), 7d mean = 422.2 (lowers risk)"
+false alarm,43,2015-12-15 06:00:00,0.9558824,,,"Hours since any maintenance = 312.0 (raises risk) | Rotation (load), 24h mean = 379.2 (raises risk) | Component 1 hours since replacement = 312.0 (lowers risk)"
+false alarm,49,2015-12-09 06:00:00,0.9558824,2015-12-26 06:00:00,comp4,"Hours since any maintenance = 312.0 (raises risk) | Vibration, 24h mean = 49.1 (raises risk) | Vibration, 24h variability = 6.6 (lowers risk)"
+missed event,81,2015-12-11 06:00:00,0.21052632,2015-12-13 06:00:00,comp2,Hours since any maintenance = 312.0 (raises risk) | Machine age (years) = 1.0 (lowers risk) | Vibration drift since maintenance = -2.5 (lowers risk)
+missed event,11,2015-12-15 06:00:00,0.33333334,2015-12-16 06:00:00,comp3,"Pressure, 24h mean = 120.8 (raises risk) | Hours since any maintenance = 336.0 (raises risk) | Machine age (years) = 6.0 (lowers risk)"
+missed event,28,2015-12-26 06:00:00,0.33333334,2015-12-27 06:00:00,comp1,"Voltage, 24h mean = 191.8 (raises risk) | Machine age (years) = 1.0 (lowers risk) | Hours since any maintenance = 336.0 (raises risk)"

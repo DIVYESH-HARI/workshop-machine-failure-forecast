@@ -1,0 +1,15 @@
+# Render Blueprint: deploys the Streamlit dashboard as a public web service.
+# The trained model (models/) and processed data (data/processed/) are committed,
+# so the free plan only installs packages and starts the app (no training on Render).
+services:
+  - type: web
+    name: machine-failure-forecaster
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    healthCheckPath: /_stcore/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.7
